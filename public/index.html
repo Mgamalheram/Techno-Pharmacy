@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Techno Pharmacy</title>
+<meta name="claude:search" content="موقع صيدلية عربي فيه خريطة أعضاء الجسم ودليل أدوية بدون روشتة حسب الشكوى ومساعد صحي آلي وطلب عبر واتساب. Arabic pharmacy site with body map and symptom helper.">
+<style>
+:root{color-scheme:light;--bg:#f4f7fb;--card:#fff;--ink:#172b4d;--muted:#65758b;--brand:#087f8c;--brand-dark:#075966;--accent:#25b6a4;--sun:#f5b544;--line:#e5edf3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#f5f9fc 0%,#edf5f7 100%);color:var(--ink);line-height:1.85}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:13px 20px;background:rgba(7,75,88,.97);box-shadow:0 8px 24px #123b4a20;backdrop-filter:blur(12px)}nav a{color:#eafcff;text-decoration:none;padding:8px 15px;border-radius:999px;font-size:14px;font-weight:700;transition:.2s}nav a:hover,nav a.on{background:#fff;color:var(--brand-dark)}
+main{max-width:1180px;min-height:65vh;margin:auto;padding:38px 24px 54px;animation:in .45s ease}@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.35;letter-spacing:-1px;margin:0 0 18px;color:#fff}h2{font-size:clamp(1.45rem,3vw,2rem);color:var(--brand-dark);margin:30px 0 16px}h3{color:var(--brand-dark);margin-top:0}
+main>p{color:var(--muted)}button,input,textarea{font:inherit;padding:12px 16px;border-radius:13px;border:1px solid #d4e1e9;background:#fff;color:var(--ink)}input,textarea{width:100%;outline:none;transition:.2s}input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 4px #25b6a41c}button{cursor:pointer;font-weight:700;transition:transform .2s,box-shadow .2s,border-color .2s}button:hover{transform:translateY(-2px);box-shadow:0 8px 18px #123b4a18}.go{background:linear-gradient(135deg,#0b8993,#20b49e);color:white;border:0;padding:12px 22px}.row{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.row>*{flex:0 1 auto}.c{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin:14px 0;box-shadow:0 10px 30px #193c5010;border-top:3px solid var(--accent)}
+.body{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;align-items:start}svg{width:100%;max-height:520px}.o{cursor:pointer;transition:.3s;animation:beat 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.o:hover,.o:focus,.o.sel{filter:brightness(1.2);stroke:var(--sun);stroke-width:5;outline:0}@keyframes beat{50%{transform:scale(1.035)}}.warn{border:1px solid #f0b7ad;border-right:5px solid #d94c43;background:#fff8f6}.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}.gal figure{margin:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;text-align:center;box-shadow:0 8px 24px #193c500d;transition:transform .25s,box-shadow .25s}.gal figure:hover{transform:translateY(-6px);box-shadow:0 16px 32px #193c5018}.gal svg{display:block;height:142px;max-height:none}.gal figcaption{padding:14px 10px 17px;font-weight:700;color:var(--ink);font-size:16px}.gal text{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-5px)}}a{color:var(--brand)}.gal a{color:inherit;text-decoration:none;display:block}
+/* Homepage hero */
+.hero{position:relative;overflow:hidden;padding:clamp(30px,6vw,66px);border-radius:30px;background:radial-gradient(circle at 12% 20%,#ffffff25 0 8%,transparent 9%),linear-gradient(120deg,#064f62 0%,#087f8c 55%,#22aa9a 100%);color:white;box-shadow:0 20px 45px #07596630}.hero:after{content:'✚';position:absolute;left:7%;bottom:-45px;font-size:220px;line-height:1;color:#ffffff12;transform:rotate(-12deg)}.hero p{position:relative;z-index:1;color:#e4fbfa;font-size:clamp(1rem,2vw,1.2rem);max-width:650px}.hero .row{position:relative;z-index:1}.hero .go{background:var(--sun);color:#3b2b0a}.hero button:not(.go){background:#ffffff18;color:white;border-color:#ffffff70}.section-intro{color:var(--muted);margin-top:-8px}
+footer{margin-top:55px;background:linear-gradient(135deg,#082f43 0%,#075665 55%,#087f80 100%);color:#e8f6f8;padding:58px 24px 22px;border-top:5px solid #25b6a4} .footer-wrap{max-width:1180px;margin:auto}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:34px;padding-bottom:35px}.footer-brand{font-size:25px;font-weight:800;color:#fff}.footer-desc{max-width:330px;color:#c4dce2;font-size:14px}.footer-title{font-size:16px;color:#fff;margin:5px 0 15px}.footer-links{display:grid;gap:9px}.footer-links a,footer a{color:#c9e8e8;text-decoration:none;font-size:14px;transition:color .2s}.footer-links a:hover,footer a:hover{color:#ffc95e}.footer-note{background:#ffffff12;border:1px solid #ffffff20;padding:13px 15px;border-radius:14px;color:#e6f6f6;font-size:13px}.footer-bottom{border-top:1px solid #ffffff25;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#b9d3d9;font-size:13px}.footer-bottom small{font-size:13px}
+
+/* Accessibility tools: language, theme and notifications */
+.nav-tools{display:flex;align-items:center;gap:8px;margin-inline-start:8px}.tool-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:42px;padding:8px 12px;border:1px solid #ffffff45;border-radius:999px;background:#ffffff16;color:#fff;font-size:13px}.tool-btn:hover{background:#ffffff2b}.tool-btn .tool-icon{font-size:17px;line-height:1}.notif-count{position:absolute;top:-5px;inset-inline-end:-4px;background:#ffbd4a;color:#263342;border-radius:50%;min-width:18px;height:18px;font-size:11px;display:grid;place-items:center;font-weight:800}.notif-panel{position:absolute;top:calc(100% + 10px);inset-inline-end:18px;width:min(340px,calc(100vw - 30px));background:#fff;color:#172b4d;border:1px solid #dce8ee;border-radius:18px;box-shadow:0 18px 50px #062c3b35;padding:14px;display:none;z-index:50}.notif-panel.open{display:block}.notif-head{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:800;margin-bottom:10px}.notif-item{padding:10px 8px;border-bottom:1px solid #edf1f4;font-size:13px}.notif-item:last-child{border:0}.notif-empty{color:#75869a;text-align:center;padding:18px 5px;font-size:13px}.notif-clear{border:0;background:#eef6f7;color:#075966;padding:5px 10px;border-radius:9px;font-size:12px}.toast{position:fixed;bottom:22px;inset-inline:50% auto;transform:translateX(50%) translateY(20px);background:#073f4d;color:white;padding:12px 18px;border-radius:14px;box-shadow:0 12px 35px #052e3b45;opacity:0;pointer-events:none;transition:.25s;z-index:1000;max-width:calc(100vw - 30px);text-align:center}.toast.show{opacity:1;transform:translateX(50%) translateY(0)}
+body.dark{--bg:#0c1923;--card:#142634;--ink:#e7f1f6;--muted:#a8bbc8;--line:#263d4b;background:linear-gradient(180deg,#0c1923,#102431);color:var(--ink)}body.dark .c,body.dark .gal figure{background:#142634;border-color:#294454;color:#e7f1f6}body.dark .gal figcaption,body.dark h3{color:#d7f5f1}body.dark h2{color:#65d5c5}body.dark input,body.dark textarea,body.dark button:not(.go):not(.tool-btn){background:#172d3b;color:#e7f1f6;border-color:#355365}body.dark .warn{background:#382725;border-color:#8c4a42}body.dark .notif-panel{background:#142634;color:#e7f1f6;border-color:#355365}body.dark .notif-item{border-color:#294454}body.dark .notif-clear{background:#203b49;color:#bdeee7}body.dark .section-intro,body.dark main>p{color:#a8bbc8}
+.auth-card{max-width:520px;margin:25px auto;padding:30px}.auth-heading{text-align:center}.auth-icon{width:76px;height:76px;margin:0 auto 12px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(135deg,#d9f7f2,#e5f0ff);font-size:34px}.auth-card .row{margin:12px 0}.auth-card input{min-width:0}.field-wrap{position:relative;flex:1 1 100%}.field-wrap .field-icon{position:absolute;inset-inline-start:13px;top:50%;transform:translateY(-50%);opacity:.65}.field-wrap input{padding-inline-start:42px}.auth-card .go{width:100%;margin-top:8px}
+@media(max-width:760px){.nav-tools{margin-inline-start:0;flex-shrink:0}.tool-btn{padding:7px 10px}.tool-btn .tool-label{display:none}.notif-panel{inset-inline-end:8px}}
+
+@media(max-width:760px){main{padding:24px 15px 40px}nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:10px}nav a{white-space:nowrap;padding:7px 12px}.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}.hero{border-radius:22px}.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gal figure{border-radius:16px}.gal svg{height:112px}.gal figcaption{font-size:14px;padding:11px 6px}}
+@media(max-width:430px){.footer-grid{grid-template-columns:1fr}.footer-bottom{display:block}.footer-bottom>*{display:block;margin:5px 0}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Responsive navigation/header */
+.nav-toggle{display:none;align-items:center;justify-content:center;gap:9px;border:1px solid #ffffff55;border-radius:12px;background:#ffffff18;color:#fff;padding:9px 13px;font-weight:800}
+.nav-toggle-icon{font-size:20px;line-height:1}
+@media(max-width:760px){
+ nav#nav{justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 12px;overflow:visible}
+ nav#nav .nav-toggle{display:inline-flex;order:0;flex:0 0 auto}
+ nav#nav .nav-tools{order:1;margin:0;flex:0 0 auto;gap:6px}
+ nav#nav .tool-btn{padding:8px 10px;min-width:40px}
+ nav#nav>a{display:none;order:2;flex:1 1 calc(50% - 8px);justify-content:center;text-align:center;white-space:normal;padding:9px 8px;border:1px solid #ffffff22;border-radius:12px;background:#ffffff0d}
+ nav#nav.menu-open>a{display:flex}
+ nav#nav.menu-open{box-shadow:0 12px 28px #123b4a35}
+ nav#nav .notif-panel{top:calc(100% + 8px);inset-inline-end:8px}
+}
+@media(max-width:380px){
+ nav#nav .tool-btn{padding:7px 8px}
+ nav#nav .nav-toggle{padding:8px 10px}
+ nav#nav>a{flex-basis:100%}
+}
+
+</style>
+</head>
+<body>
+<nav id="nav"></nav><main id="app"></main><div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer><div class="footer-wrap"><div class="footer-grid">
+<section><div class="footer-brand">✚ Techno Pharmacy</div><p class="footer-desc">رعايتك الصحية تبدأ بخطوة بسيطة. تصفح خدماتنا، تعرف على المعلومات الصحية العامة، وتواصل مع الصيدلي لمراجعة طلبك.</p><div class="footer-note">نهتم بصحتك ونساعدك في الوصول للمعلومة والخدمة المناسبة.</div></section>
+<section><h3 class="footer-title">روابط سريعة</h3><div class="footer-links"><a href="#home">الرئيسية</a><a href="#body">خريطة الجسم</a><a href="#meds">دليل الأدوية</a><a href="#bot">المساعد الصحي</a></div></section>
+<section><h3 class="footer-title">خدماتنا</h3><div class="footer-links"><a href="#skin">العناية بالبشرة</a><a href="#hair">العناية بالشعر</a><a href="#kids">ركن الأطفال</a><a href="#sugar">متابعة السكر</a><a href="#cardio">صحة القلب</a><a href="#order">الطلبات والتوصيل</a></div></section>
+<section><h3 class="footer-title">معلومات مهمة</h3><div class="footer-links"><a href="#safety">التحذيرات والمراجع</a><a href="#order">اطلب أو اسأل الصيدلي</a></div><p class="footer-note">المحتوى للتوعية فقط وليس بديلاً عن التشخيص أو استشارة الطبيب. في حالات الطوارئ اتصل بالإسعاف 123.</p></section>
+</div><div class="footer-bottom"><small>© 2026 Techno Pharmacy. جميع الحقوق محفوظة.</small><small>صحتك أولويتنا · معلومات صحية بمسؤولية</small></div></div></footer>
+<script>
+const PHONE=''; // رقم واتساب الصيدلية بالصيغة الدولية بدون +
+// الأعضاء: الاسم، الأعراض، اقتراح بدون روشتة (فاضي = لازم طبيب)، علامات الخطر
+const O={
+head:['الرأس','صداع خفيف أو شد','باراسيتامول','صداع مفاجئ شديد، ضعف في ناحية، زغللة أو تلعثم'],
+nose:['الأنف والحساسية','رشح، عطس، انسداد','محلول ملحي للأنف، لوراتادين','تورم الوجه أو ضيق النفس'],
+throat:['الحلق','التهاب بسيط أو خشونة','أقراص استحلاب ملطفة، غرغرة ماء بملح','صعوبة بلع أو تنفس، حرارة عالية'],
+lungs:['الصدر والتنفس','كحة أو ضيق نفس','','ضيق نفس، كحة بدم، زرقة الشفاه'],
+heart:['القلب','ألم صدر أو خفقان','','أي ألم أو ضغط في الصدر'],
+stomach:['المعدة','حموضة أو عسر هضم','مضاد حموضة (ألجينات أو كربونات كالسيوم)','قيء دموي، براز أسود، ألم شديد'],
+gut:['الأمعاء','إسهال أو إمساك خفيف','محلول معالجة الجفاف للإسهال، ملين ألياف للإمساك','دم في البراز، جفاف، ألم شديد مستمر'],
+urine:['المسالك البولية','حرقان أو تكرار التبول','','حرارة، ألم في الجنب، دم في البول'],
+joint:['العضلات والمفاصل','شد أو ألم خفيف','جل مسكن موضعي، كمادات','تورم شديد، إصابة قوية، عدم القدرة على الحركة']};
+const P={home:'الرئيسية',safety:'التحذيرات والمراجع',body:'خريطة الجسم',meds:'دليل الأدوية',bot:'المساعد الصحي',order:'طلبك'};
+let cart=[],sel=null,chat=['أهلاً! اكتب شكواك، مثلاً: عندي صداع. أنا مساعد آلي ولست طبيباً.'],info={n:'',a:'',m:''};
+const $=id=>document.getElementById(id),esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const danger=k=>`<div class="c warn"><b>اطلب طبيب أو الإسعاف (123) فوراً لو عندك:</b> ${O[k][3]}</div>`;
+function advice(k){const o=O[k];return `<div class=c><h3>${o[0]}</h3><p>${o[1]}</p>${o[2]?`<p><b>اقتراح للبالغين:</b> ${o[2]}</p><p>لا يناسب الجميع. لو حامل أو مرضع، أو السن أقل من 12، أو عندك مرض مزمن أو حساسية أو بتاخد أدوية، اسأل الصيدلي الأول. اقرأ النشرة، ولو الأعراض استمرت أكثر من يومين روح لطبيب.</p><button class=go onclick="add('${k}')">أضف لطلبي</button>`:'<p><b>الحالة دي محتاجة كشف طبيب، ومش هنرشح دواء من غير فحص.</b></p>'}</div>${danger(k)}`}
+function add(k){if(!cart.includes(O[k][2]))cart.push(O[k][2]);notify(lang==='ar'?'تمت إضافة العنصر إلى طلبك':'Item added to your order');location.hash='order'}
+const organ=(k,shape,color)=>shape.replace('/>',` class="o ${sel===k?'sel':''}" fill="${color}" tabindex=0 role=button aria-label="${O[k][0]}" onclick="pick('${k}')" onkeydown="if(event.key==='Enter')pick('${k}')"/>`);
+function pick(k){sel=k;render()}
+function ask(e){e.preventDefault();const t=$('q').value.trim();if(!t)return;
+ const words={head:/صداع|راس|رأس|دماغ/,nose:/رشح|عطس|زكام|برد|حساسي|انف|أنف/,throat:/حلق|زور|بلع/,lungs:/كح|نفس|تنفس|صدر/,heart:/قلب|خفقان|صدر/,stomach:/معد|حموض|حرقان في المعدة|هضم/,gut:/اسهال|إسهال|امساك|إمساك|مغص|بطن/,urine:/بول|تبول/,joint:/مفصل|ركب|ظهر|عضل|رقب/};
+ let hit=Object.keys(words).filter(k=>words[k].test(t));
+ if(hit.includes('heart'))hit=['heart'];
+ const risky=/حامل|مرضع|طفل|ابني|بنتي|ضغط|سكر|كبد|كلى|شديد/.test(t);
+ chat.push('أنت: '+esc(t));
+ chat.push(!hit.length?'مش قادر أحدد. جرّب خريطة الجسم، أو كلّم الصيدلي أو الطبيب.':risky?'حالتك محتاجة صيدلي أو طبيب قبل أي دواء. لو فيه ألم في الصدر أو ضيق نفس كلّم الإسعاف 123.':hit.map(advice).join(''));render()}
+function send(e){e.preventDefault();
+ const msg=`طلب جديد\nالاسم: ${info.n}\nالعنوان: ${info.a}\nالمقترحات: ${cart.join('، ')||'-'}\nالشكوى أو الأدوية: ${info.m}`;
+ if(PHONE)window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg),'_blank');
+ else{$('out').hidden=false;$('out').value=msg;$('out').select()}notify(lang==='ar'?'تم تجهيز طلبك بنجاح':'Your order has been prepared successfully');}
+const gal=(l,start=0)=>'<div class=gal>'+l.map(([e,t,a,b],i)=>`<figure><a href="#${GO[i+start]}"><svg viewBox="0 0 160 120" aria-hidden=true><defs><linearGradient id=g${i} x2=1 y2=1><stop stop-color="${a}"/><stop offset=1 stop-color="${b}"/></linearGradient></defs><rect width=160 height=120 fill="url(#g${i})"/><circle cx=130 cy=25 r=40 fill="#fff" opacity=.2 /><circle cx=25 cy=105 r=30 fill="#fff" opacity=.15 /><text x=80 y=80 font-size=56 text-anchor=middle>${e}</text></svg><figcaption>${t}</figcaption></a></figure>`).join('')+'</div>';
+const PICS=[['💊','دليل الأدوية','#087f8c','#75d8c7'],['🩺','الاستشارة الصحية','#2466a8','#9bc9f2'],['🧸','ركن الأطفال','#d18a24','#ffe2a1'],['🩸','متابعة السكر','#bd5362','#ffc0c7'],['❤️','صحة القلب','#a33d61','#f6a5ba'],['🧴','العناية بالبشرة','#b65b91','#f4b8d6'],['💇','العناية بالشعر','#7455ad','#c6b5ef'],['🚚','الطلبات والتوصيل','#d58a35','#ffdb91']];
+const GO=['meds','bot','kids','sugar','cardio','skin','hair','order'];
+const svc=(t,x)=>()=>`<h2>${t}</h2><div class=c><p>${x}</p><a href=#order><button class=go>اطلب أو اسأل الصيدلي</button></a></div><p><a href=#home>رجوع للرئيسية</a></p>`;
+let users={},me='',note='';
+let lang=localStorage.getItem('tp-lang')||'ar',theme=localStorage.getItem('tp-theme')||'light';
+document.body.classList.toggle('dark',theme==='dark');
+let notifications=(()=>{try{return JSON.parse(localStorage.getItem('tp-notifications')||'[]')}catch(e){return []}})();
+const T={
+'الرئيسية':'Home','التحذيرات والمراجع':'Warnings & References','خريطة الجسم':'Body Map','دليل الأدوية':'Medicine Guide','المساعد الصحي':'Health Assistant','طلبك':'Your Order','دخول':'Login','تسجيل جديد':'Create Account','خروج':'Logout','روابط سريعة':'Quick Links','خدماتنا':'Our Services','معلومات مهمة':'Important Information','العناية بالبشرة':'Skin Care','العناية بالشعر':'Hair Care','ركن الأطفال':'Kids Corner','متابعة السكر':'Diabetes Monitoring','صحة القلب':'Heart Health','الطلبات والتوصيل':'Orders & Delivery','اطلب أو اسأل الصيدلي':'Order or Ask the Pharmacist','الرعاية الصحية':'Healthcare','الخدمات الصحية':'Healthcare Services','العناية الشخصية':'Personal Care','صحتك أقرب ليك':'Your Health, Closer to You','من باب بيتك':'Right at Your Doorstep','حدد مكان الألم':'Select the Pain Area','اسأل المساعد الصحي':'Ask the Health Assistant','المحتوى للتوعية فقط وليس بديلاً عن التشخيص أو استشارة الطبيب. في حالات الطوارئ اتصل بالإسعاف 123.':'This content is for awareness only and does not replace a diagnosis or medical advice. In emergencies, call 123.','الرأس':'Head','الأنف والحساسية':'Nose & Allergies','الحلق':'Throat','الصدر والتنفس':'Chest & Breathing','القلب':'Heart','المعدة':'Stomach','الأمعاء':'Intestines','المسالك البولية':'Urinary Tract','العضلات والمفاصل':'Muscles & Joints','تسجيل الدخول':'Login','إنشاء حساب جديد':'Create a New Account','الاسم':'Name','رقم الموبايل':'Mobile Number','كلمة السر (6 على الأقل)':'Password (at least 6 characters)','إنشاء الحساب':'Create Account','كلمة المرور':'Password','الحساب تجريبي ومحفوظ على الجهاز ده فقط، فلا تستخدم كلمة سر مهمة.':'This is a demo account stored only on this device. Do not use an important password.','الرقم مسجل بالفعل':'This number is already registered','الرقم أو كلمة السر غير صحيحة':'Incorrect number or password','اختار من الرسم أو من الأزرار.':'Choose from the diagram or the buttons.','اضغط على العضو اللي بيوجعك':'Select the body area that hurts','دليل حسب الشكوى':'Guide by Symptom','المساعد الصحي الآلي':'Automated Health Assistant','اكتب شكواك':'Describe your symptoms','إرسال':'Send','طلبك':'Your Order','العنوان':'Address','السن، الأعراض، الأمراض المزمنة، أو أدوية تانية':'Age, symptoms, chronic conditions, or other medications','تجهيز رسالة الطلب':'Prepare Order Message','إرسال للصيدلي على واتساب':'Send to Pharmacist on WhatsApp','الصيدلي يراجع الطلب قبل الصرف.':'The pharmacist will review your order before dispensing.','لسه ما أضفتش حاجة.':'You have not added anything yet.','حذف':'Remove','تحذيرات مهمة':'Important Warnings','ملاحظات':'Notes','مراجع (بالإنجليزية)':'References (English)','رجوع للرئيسية':'Back to Home','نهتم بصحتك ونساعدك في الوصول للمعلومة والخدمة المناسبة.':'We care about your health and help you find the right information and service.','صحتك أولويتنا · معلومات صحية بمسؤولية':'Your health comes first · Responsible health information','© 2026 Techno Pharmacy. جميع الحقوق محفوظة.':'© 2026 Techno Pharmacy. All rights reserved.','المحتوى للتوعية وليس تشخيصاً ولا بديلاً عن الطبيب أو الصيدلي.':'This content is for awareness and is not a diagnosis or a substitute for a doctor or pharmacist.','أضف لطلبي':'Add to My Order','اقتراح للبالغين:':'Suggestion for adults:','اطلب طبيب أو الإسعاف (123) فوراً لو عندك:':'Seek medical help or call ambulance (123) immediately if you have:','الحالة دي محتاجة كشف طبيب، ومش هنرشح دواء من غير فحص.':'This condition requires medical assessment. We will not recommend medicine without an examination.','لا يناسب الجميع.':'This may not be suitable for everyone.','أنت:':'You:','مش قادر أحدد. جرّب خريطة الجسم، أو كلّم الصيدلي أو الطبيب.':'I could not identify that. Try the body map or contact a pharmacist or doctor.','حالتك محتاجة صيدلي أو طبيب قبل أي دواء. لو فيه ألم في الصدر أو ضيق نفس كلّم الإسعاف 123.':'Your condition needs a pharmacist or doctor before taking medicine. For chest pain or shortness of breath, call 123.','الطلبات والتوصيل':'Orders & Delivery','العناية اليومية بالبشرة والشعر.':'Daily skin and hair care.','المزيد من الخدمات':'More Services'
+};
+const translateText=(v)=>{const x=v.trim();return T[x]||v};
+// Keep each element's original Arabic text so switching back never translates
+// an already-translated English string.
+const originalTextNodes=new WeakMap();
+const originalAttributes=new WeakMap();
+function applyLanguage(){
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.title='Techno Pharmacy';
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ let n;
+ while(n=walker.nextNode()){
+  if(n.parentElement?.closest('script,style'))continue;
+  if(!originalTextNodes.has(n))originalTextNodes.set(n,n.nodeValue);
+  const original=originalTextNodes.get(n);
+  n.nodeValue=lang==='en'?translateText(original):original;
+ }
+ document.querySelectorAll('[placeholder],[aria-label]').forEach(el=>{
+  let saved=originalAttributes.get(el);
+  if(!saved){saved={};originalAttributes.set(el,saved)}
+  for(const attr of ['placeholder','aria-label']){
+   if(!el.hasAttribute(attr))continue;
+   if(!(attr in saved))saved[attr]=el.getAttribute(attr);
+   el.setAttribute(attr,lang==='en'?translateText(saved[attr]):saved[attr]);
+  }
+ });
+ const langBtn=document.getElementById('langToggle');
+ if(langBtn)langBtn.innerHTML=`<span class="tool-icon">🌐</span><span class="tool-label">${lang==='ar'?'English':'العربية'}</span>`;
+ const themeBtn=document.getElementById('themeToggle');
+ if(themeBtn)themeBtn.innerHTML=`<span class="tool-icon">${theme==='dark'?'☀️':'🌙'}</span><span class="tool-label">${lang==='ar'?(theme==='dark'?'الوضع الفاتح':'الوضع الداكن'):(theme==='dark'?'Light Mode':'Dark Mode')}</span>`;
+}
+function toast(msg){const el=$('toast');if(!el)return;el.textContent=lang==='en'?translateText(msg):msg;el.classList.add('show');clearTimeout(window._toastTimer);window._toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
+function notify(msg){notifications.unshift({msg,time:new Date().toLocaleString(lang==='ar'?'ar-EG':'en-US')});notifications=notifications.slice(0,12);try{localStorage.setItem('tp-notifications',JSON.stringify(notifications))}catch(e){};renderNotifications();toast(msg)}
+function renderNotifications(){const count=$('notifCount'),list=$('notifList');if(count)count.textContent=notifications.length?notifications.length:'';if(list)list.innerHTML=notifications.length?notifications.map(x=>`<div class="notif-item"><div>${lang==='en'?translateText(x.msg):x.msg}</div><small>${x.time}</small></div>`).join(''):`<div class="notif-empty">${lang==='ar'?'لا توجد إشعارات حالياً':'No notifications yet'}</div>`}
+function toggleNotifications(){const p=$('notifPanel');p.classList.toggle('open');renderNotifications()}
+function clearNotifications(){notifications=[];try{localStorage.setItem('tp-notifications','[]')}catch(e){}renderNotifications();toast(lang==='ar'?'تم مسح الإشعارات':'Notifications cleared')}
+function toggleLanguage(){lang=lang==='ar'?'en':'ar';localStorage.setItem('tp-lang',lang);render();}
+function toggleTheme(){theme=theme==='dark'?'light':'dark';localStorage.setItem('tp-theme',theme);document.body.classList.toggle('dark',theme==='dark');applyLanguage()}
+
+try{users=JSON.parse(localStorage.getItem('tp-users'))||{};me=localStorage.getItem('tp-me')||''}catch(e){}
+if(users[me])info.n=users[me].name;else me='';
+const keep=()=>{try{localStorage.setItem('tp-users',JSON.stringify(users));localStorage.setItem('tp-me',me)}catch(e){}};
+const hash=async s=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))).map(b=>b.toString(16).padStart(2,'0')).join('');
+async function auth(e,isNew){e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),k=f.phone.trim(),u=users[k];
+ if(isNew){if(u){note='الرقم مسجل بالفعل';return render()}const salt=String(Math.random());users[k]={name:f.name,salt,pw:await hash(salt+f.pw)}}
+ else if(!u||u.pw!==await hash(u.salt+f.pw)){note='الرقم أو كلمة السر غير صحيحة';return render()}
+ me=k;info.n=users[k].name;note='';keep();notify(isNew?(lang==='ar'?'تم إنشاء حسابك بنجاح':'Your account was created'):(lang==='ar'?'تم تسجيل الدخول بنجاح':'You are now logged in'));location.hash='home'}
+function logout(){me='';info={n:'',a:'',m:''};cart=[];chat=chat.slice(0,1);keep();notify(lang==='ar'?'تم تسجيل الخروج':'You have logged out');location.hash='home';render()}
+const authForm=isNew=>`<h2 class="auth-heading">${isNew?(lang==='ar'?'إنشاء حساب جديد':'Create a New Account'):(lang==='ar'?'تسجيل الدخول':'Login')}</h2><form class="c auth-card" onsubmit="auth(event,${isNew})"><div class="auth-icon">${isNew?'👤➕':'🔐'}</div><p class="auth-heading">${isNew?(lang==='ar'?'انضم إلى Techno Pharmacy':'Join Techno Pharmacy'):(lang==='ar'?'أهلاً بعودتك':'Welcome Back')}</p>${isNew?`<div class="row"><div class="field-wrap"><span class="field-icon">👤</span><input name="name" placeholder="${lang==='ar'?'الاسم':'Name'}" autocomplete="name" required></div></div>`:''}<div class="row"><div class="field-wrap"><span class="field-icon">📱</span><input name="phone" type="tel" placeholder="${lang==='ar'?'رقم الموبايل':'Mobile Number'}" autocomplete="tel" required></div></div><div class="row"><div class="field-wrap"><span class="field-icon">🔒</span><input name="pw" type="password" minlength="6" placeholder="${lang==='ar'?'كلمة السر (6 على الأقل)':'Password (at least 6 characters)'}" autocomplete="${isNew?'new-password':'current-password'}" required></div></div><button class="go">${isNew?(lang==='ar'?'إنشاء الحساب':'Create Account'):(lang==='ar'?'دخول':'Login')}</button><p role="status">${note}</p><p class="section-intro">ℹ️ ${lang==='ar'?'الحساب تجريبي ومحفوظ على الجهاز ده فقط، فلا تستخدم كلمة سر مهمة.':'This demo account is stored only on this device. Do not use an important password.'}</p></form>`;
+const V={
+login:()=>authForm(false),register:()=>authForm(true),
+skin:svc('العناية بالبشرة','اختيار الغسول والمرطب وواقي الشمس حسب نوع البشرة.'),
+hair:svc('العناية بالشعر','شامبوهات وسيرم وزيوت حسب نوع الشعر ومشكلته.'),
+kids:svc('ركن الأطفال','مستلزمات رعاية الطفل. أي دواء للأطفال لازم يتحدد مع الطبيب أو الصيدلي.'),
+sugar:svc('متابعة السكر','أجهزة قياس وشرائط ومتابعة ميعاد تكرار العلاج.'),
+cardio:svc('صحة القلب','أجهزة قياس الضغط ومتابعة علاجك. أي ألم في الصدر: اتصل بالإسعاف 123 فوراً.'),
+safety:()=>`<h2>تحذيرات مهمة</h2><div class="c warn"><p>الإسعاف 123 فوراً عند ألم الصدر أو ضيق النفس أو فقدان الوعي أو نزيف شديد.</p><p>لا تجمع دواءين فيهم باراسيتامول، مثل المسكن مع دواء البرد.</p><p>لو أخدت جرعة أكبر من المسموح اطلب المساعدة فوراً حتى لو حاسس إنك كويس.</p></div>
+<h2>ملاحظات</h2><div class=c><p>الموقع للتوعية وليس تشخيصاً ولا بديلاً عن الطبيب أو الصيدلي.</p><p>متاخدش مضاد حيوي من غير روشتة.</p><p>بلّغ الصيدلي بكل أدويتك وأمراضك وأي حمل أو رضاعة.</p></div>
+<h2>مراجع (بالإنجليزية)</h2><div class=c>${[['NHS: الباراسيتامول للبالغين','https://www.nhs.uk/medicines/paracetamol-for-adults/about-paracetamol-for-adults/'],['NHS Wales: الباراسيتامول','https://111.wales.nhs.uk/encyclopaedia/p/article/paracetamolforadults'],['NHS Lanarkshire: العناية الذاتية','https://www.nhslanarkshire.scot.nhs.uk/?p=77394'],['NHS BLMK: أدوية الأعراض البسيطة (2023)','https://medicines.bedfordshirelutonandmiltonkeynes.icb.nhs.uk/wp-content/uploads/2023/04/BLMK-ICB-Homely-Remedies-Toolkit-April-2023.pdf']].map(([t,u])=>`<p><a href="${u}" target=_blank rel=noopener>${t}</a></p>`).join('')}</div>`,
+home:()=>`<section class="hero"><h1>صحتك أقرب ليك<br>من باب بيتك</h1><p>حدد مكان التعب، اعرف الخطوة المناسبة، واستكشف خدماتنا الصحية أو ابعت طلبك للصيدلي.</p><div class=row><a href=#body><button class=go>حدد مكان الألم</button></a><a href=#bot><button>اسأل المساعد الصحي</button></a></div></section><h2>الخدمات الصحية</h2><p class="section-intro">معلومات وأدوات تساعدك في متابعة صحتك والوصول للخدمة المناسبة.</p>${gal(PICS.slice(0,5))}<h2>العناية الشخصية</h2><p class="section-intro">اختيارات للعناية اليومية بالبشرة والشعر.</p>${gal(PICS.slice(5,7),5)}<h2>الطلبات والتوصيل</h2><p class="section-intro">جهز طلبك وأرسل التفاصيل للصيدلي لمراجعته.</p>${gal(PICS.slice(7),7)}`,
+body:()=>`<h2>اضغط على العضو اللي بيوجعك</h2><div class=body><svg viewBox="0 0 300 560"><g fill="#8fe3cc" opacity=".35"><circle cx=150 cy=60 r=50 /><path d="M110 115h80l45 30 40 170-28 8-42-130-5 110 15 240h-40l-25-200-25 200H85l15-240-5-110-42 130-28-8 40-170z"/></g>
+${organ('head','<path d="M118 55q0-35 32-30 35-5 33 30-10 18-33 8-22 10-32-8z"/>','#f28ab2')}${organ('nose','<circle cx="150" cy="80" r="10"/>','#ffb545')}${organ('throat','<rect x="139" y="104" width="22" height="35" rx="8"/>','#b07cd8')}
+${organ('lungs','<path d="M142 145q-45 5-40 85l40-12zM158 145q45 5 40 85l-40-12z"/>','#5bb6e8')}${organ('heart','<path d="M153 215c-35-22-12-48 0-27 14-21 38 6 0 27z"/>','#e2483d')}
+${organ('stomach','<path d="M155 232q48-5 32 33-18 27-55 8 30 0 23-41z"/>','#ff8a4c')}${organ('gut','<rect x="112" y="282" width="76" height="55" rx="22"/>','#d9a066')}${organ('urine','<ellipse cx="150" cy="360" rx="20" ry="15"/>','#ffd93d')}
+${organ('joint','<circle cx="118" cy="440" r="18"/>','#2fbf9b')}</svg>
+<div>${sel?advice(sel):'<div class=c>اختار من الرسم أو من الأزرار.</div>'}<div class=row>${Object.keys(O).map(k=>`<button onclick="pick('${k}')">${O[k][0]}</button>`).join('')}</div></div></div>`,
+meds:()=>`<h2>دليل حسب الشكوى</h2>${Object.keys(O).map(advice).join('')}`,
+bot:()=>`<h2>المساعد الصحي الآلي</h2><div role=log>${chat.map(m=>`<div class=c>${m}</div>`).join('')}</div><form class=row onsubmit="ask(event)"><input id=q placeholder="اكتب شكواك"><button class=go>إرسال</button></form>`,
+order:()=>`<h2>طلبك</h2><div class=c>${cart.map((x,i)=>`<p>${x} <button onclick="cart.splice(${i},1);render()">حذف</button></p>`).join('')||'لسه ما أضفتش حاجة.'}</div><form onsubmit="send(event)">${[['n','الاسم'],['a','العنوان'],['m','السن، الأعراض، الأمراض المزمنة، أو أدوية تانية']].map(([k,l])=>`<div class=row><input style="flex:1" placeholder="${l}" value="${esc(info[k])}" oninput="info.${k}=this.value" required></div>`).join('')}<button class=go>${PHONE?'إرسال للصيدلي على واتساب':'تجهيز رسالة الطلب'}</button></form><p>الصيدلي يراجع الطلب قبل الصرف.${PHONE?'':' انسخ الرسالة وابعتها للصيدلية.'}</p><textarea id=out hidden rows=7 style="width:100%;box-sizing:border-box" readonly></textarea>`};
+function toggleNavMenu(){
+ const n=$('nav');const opened=n.classList.toggle('menu-open');
+ const b=n.querySelector('.nav-toggle');if(b)b.setAttribute('aria-expanded',String(opened));
+}
+document.addEventListener('click',e=>{
+ const link=e.target.closest('#nav a');
+ if(link){const n=$('nav');n.classList.remove('menu-open');const b=n.querySelector('.nav-toggle');if(b)b.setAttribute('aria-expanded','false');}
+});
+function render(){const h=location.hash.slice(1),p=V[h]?h:'home';
+ $('nav').innerHTML=`<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav" onclick="toggleNavMenu()"><span class="nav-toggle-icon">☰</span><span>${lang==='ar'?'القائمة':'Menu'}</span></button>`+Object.keys(P).map((k,i)=>`<a href="#${k}" class="${k===p?'on':''}"><span aria-hidden="true">${['⌂','⚠️','🧍','💊','🩺','🛒'][i]}</span> ${lang==='ar'?P[k]:(T[P[k]]||P[k])}</a>`).join('')+(me?`<a href="#home" onclick="logout()">🚪 ${lang==='ar'?'خروج':'Logout'} (${esc(users[me].name)})</a>`:`<a href="#login">🔐 ${lang==='ar'?'دخول':'Login'}</a><a href="#register">👤➕ ${lang==='ar'?'تسجيل جديد':'Register'}</a>`)+`<div class="nav-tools"><button id="langToggle" class="tool-btn" onclick="toggleLanguage()"><span class="tool-icon">🌐</span><span class="tool-label">${lang==='ar'?'English':'العربية'}</span></button><button id="themeToggle" class="tool-btn" onclick="toggleTheme()"><span class="tool-icon">${theme==='dark'?'☀️':'🌙'}</span><span class="tool-label">${lang==='ar'?(theme==='dark'?'الوضع الفاتح':'الوضع الداكن'):(theme==='dark'?'Light Mode':'Dark Mode')}</span></button><button class="tool-btn" onclick="toggleNotifications()" aria-label="Notifications"><span class="tool-icon">🔔</span><span class="tool-label">${lang==='ar'?'الإشعارات':'Notifications'}</span><span id="notifCount" class="notif-count"></span></button></div><div id="notifPanel" class="notif-panel"><div class="notif-head"><span>${lang==='ar'?'الإشعارات':'Notifications'}</span><button class="notif-clear" onclick="clearNotifications()">${lang==='ar'?'مسح الكل':'Clear all'}</button></div><div id="notifList"></div></div>`;$('app').innerHTML=V[p]();applyLanguage();renderNotifications()}
+addEventListener('hashchange',()=>{note='';render();scrollTo(0,0)});if(!sessionStorage.getItem('tp-welcome')){notifications.unshift({msg:'مرحباً بك في Techno Pharmacy',time:new Date().toLocaleString('ar-EG')});notifications=notifications.slice(0,12);try{localStorage.setItem('tp-notifications',JSON.stringify(notifications));sessionStorage.setItem('tp-welcome','1')}catch(e){}}render();
+</script>
+</body>
+</html>
